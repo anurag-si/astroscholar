@@ -14,6 +14,7 @@ COPY src/ src/
 RUN uv sync --locked --no-dev
 ENV PATH="/app/.venv/bin:$PATH" PUBLIC_DEMO=1
 COPY data/manifest.json data/manifest.json
-RUN python -m nasa_rag.library || python -m nasa_rag.library
+RUN python -c "from nasa_rag.library import encoder; encoder()"
+COPY data/demo.enc data/demo.enc
 COPY --from=ui /web/dist web/dist
-CMD ["sh","-c","exec uvicorn nasa_rag.api:app --host 0.0.0.0 --port ${PORT:-10000} --limit-concurrency 12"]
+CMD ["sh","-c","python -m nasa_rag.snapshot && exec uvicorn nasa_rag.api:app --host 0.0.0.0 --port ${PORT:-10000} --limit-concurrency 12"]

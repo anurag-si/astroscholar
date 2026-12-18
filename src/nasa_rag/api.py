@@ -100,7 +100,7 @@ def add(key: str):
 
 @app.get("/api/pdf/{key}")
 def pdf(key: str):
-    if key not in library() or not pdf_path(key).is_file():
+    if key not in library() or (not public and not pdf_path(key).is_file()):
         raise HTTPException(404, "PDF unavailable.")
     if public:
         return RedirectResponse(library()[key]["pdf_url"])

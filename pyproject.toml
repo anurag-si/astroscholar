@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nasa-rag"
+version = "0.1.0"
+description = "Python project for NASA document retrieval and question answering"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31,<3", "fastapi>=0.115,<1", "uvicorn>=0.32,<1",
+    "pymupdf>=1.25,<2", "chromadb>=1.0,<2", "numpy>=1.26,<3",
+    "huggingface-hub>=0.30,<2", "onnxruntime>=1.19,<2", "tokenizers>=0.21,<1",
+    "langchain-core>=1,<2", "langgraph>=1,<2", "python-dotenv>=1,<2",
+]
+
+[project.optional-dependencies]
+mac = ["mlx-lm>=0.26,<1"]
+
+[project.scripts]
+astroscholar = "nasa_rag.api:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]

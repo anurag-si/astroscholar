@@ -1,0 +1,142 @@
+[
+  {
+    "id": "20250001217",
+    "title": "The Detection of a Potential Biosignature By the Perseverance Rover on Mars",
+    "citation_url": "https://ntrs.nasa.gov/citations/20250001217",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20250001217/downloads/Hurowitz%20et%20al%20LPSC.pdf",
+    "local_path": "data/raw/20250001217.pdf"
+  },
+  {
+    "id": "20240000548",
+    "title": "Astrobiological Potential of Rocks Acquired By the Perseverance Rover in Jezero Crater, Mars",
+    "citation_url": "https://ntrs.nasa.gov/citations/20240000548",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20240000548/downloads/Bosak%20AbSciCon%202024.pdf",
+    "local_path": "data/raw/20240000548.pdf"
+  },
+  {
+    "id": "20230001083",
+    "title": "Mars 2020 Perseverance Rover Studies of the Martian Atmosphere Over Jezero From Pressure Measurements",
+    "citation_url": "https://ntrs.nasa.gov/citations/20230001083",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20230001083/downloads/supporting%20information%20Mars%202020%20Perseverance%20Rover%20Studies.docx.pdf",
+    "local_path": "data/raw/20230001083.pdf"
+  },
+  {
+    "id": "20220000501",
+    "title": "Exploring the Jezero Crater Floor: Overview of Results from the Mars 2020 Perseverance Rover’s First Science Campaign",
+    "citation_url": "https://ntrs.nasa.gov/citations/20220000501",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20220000501/downloads/Sun_Hand_Crater_Floor_Campaign_LPSC_final.pdf",
+    "local_path": "data/raw/20220000501.pdf"
+  },
+  {
+    "id": "20140010165",
+    "title": "Non-Detection of Methane in the Mars Atmosphere by the Curiosity Rover",
+    "citation_url": "https://ntrs.nasa.gov/citations/20140010165",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20140010165/downloads/20140010165.pdf",
+    "local_path": "data/raw/20140010165.pdf"
+  },
+  {
+    "id": "20130014467",
+    "title": "What Can the Curiosity Rover Tell Us About the Climate of Mars?",
+    "citation_url": "https://ntrs.nasa.gov/citations/20130014467",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20130014467/downloads/20130014467.pdf",
+    "local_path": "data/raw/20130014467.pdf"
+  },
+  {
+    "id": "20160001767",
+    "title": "Mars Exploration Rover Spirit End of Mission Report",
+    "citation_url": "https://ntrs.nasa.gov/citations/20160001767",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20160001767/downloads/20160001767.pdf",
+    "local_path": "data/raw/20160001767.pdf"
+  },
+  {
+    "id": "20090014114",
+    "title": "Mars Exploration Rover Mission",
+    "citation_url": "https://ntrs.nasa.gov/citations/20090014114",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20090014114/downloads/20090014114.pdf",
+    "local_path": "data/raw/20090014114.pdf"
+  },
+  {
+    "id": "20240000509",
+    "title": "Field Geologic Mapping of Sample Sites From the Ground and the Air With Perseverance Rover and Ingenuity Helicopter",
+    "citation_url": "https://ntrs.nasa.gov/citations/20240000509",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20240000509/downloads/Crumpler_GXM_Fan_LPSC55.pdf",
+    "local_path": "data/raw/20240000509.pdf"
+  },
+  {
+    "id": "20230000535",
+    "title": "Provenance of Sediments in the Jezero Delta From Perseverance Rover and Orbital Observations.",
+    "citation_url": "https://ntrs.nasa.gov/citations/20230000535",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20230000535/downloads/Horgan_etal-LPSC2023-submited.pdf",
+    "local_path": "data/raw/20230000535.pdf"
+  },
+  {
+    "id": "20210026260",
+    "title": "Sampling of Jezero Crater Máaz Formation By Mars 2020 Perseverance Rover",
+    "citation_url": "https://ntrs.nasa.gov/citations/20210026260",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20210026260/downloads/Simon%20LPSC%202022%20Maaz%20samples_final.pdf",
+    "local_path": "data/raw/20210026260.pdf"
+  },
+  {
+    "id": "20150001273",
+    "title": "Abundance and Isotopic Composition of Gases in the Martian Atmosphere: First Results from the Mars Curiosity Rover",
+    "citation_url": "https://ntrs.nasa.gov/citations/20150001273",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20150001273/downloads/20150001273.pdf",
+    "local_path": "data/raw/20150001273.pdf"
+  },
+  {
+    "id": "20160005328",
+    "title": "Volatiles and Isotopes and the Exploration of Ancient and Modern Martian Habitability with the Curiosity Rover",
+    "citation_url": "https://ntrs.nasa.gov/citations/20160005328",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20160005328/downloads/20160005328.pdf",
+    "local_path": "data/raw/20160005328.pdf"
+  },
+  {
+    "id": "20130009716",
+    "title": "Integrated Results from Analysis of the Rocknest Aeolian Deposit by the Curiosity Rover",
+    "citation_url": "https://ntrs.nasa.gov/citations/20130009716",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20130009716/downloads/20130009716.pdf",
+    "local_path": "data/raw/20130009716.pdf"
+  },
+  {
+    "id": "20160012384",
+    "title": "Exploration of Mars with the ChemCam LIBS Instrument and the Curiosity Rover",
+    "citation_url": "https://ntrs.nasa.gov/citations/20160012384",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20160012384/downloads/20160012384.pdf",
+    "local_path": "data/raw/20160012384.pdf"
+  },
+  {
+    "id": "20230000588",
+    "title": "Exploring the Jezero Delta Front: Overview of Results From the Mars 2020 Perseverance Rover’s Second Science Campaign",
+    "citation_url": "https://ntrs.nasa.gov/citations/20230000588",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20230000588/downloads/Williams%20et%20al_LPSC%202023%20Delta%20Front%20Overview%20abstract_v5.pdf",
+    "local_path": "data/raw/20230000588.pdf"
+  },
+  {
+    "id": "20140013470",
+    "title": "NASA Mars 2020 Rover Mission: New Frontiers in Science",
+    "citation_url": "https://ntrs.nasa.gov/citations/20140013470",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20140013470/downloads/20140013470.pdf",
+    "local_path": "data/raw/20140013470.pdf"
+  },
+  {
+    "id": "20140010431",
+    "title": "Preliminary Geological Map of the Peace Vallis Fan Integrated with In Situ Mosaics From the Curiosity Rover, Gale Crater, Mars",
+    "citation_url": "https://ntrs.nasa.gov/citations/20140010431",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20140010431/downloads/20140010431.pdf",
+    "local_path": "data/raw/20140010431.pdf"
+  },
+  {
+    "id": "20140017076",
+    "title": "Origin of Chlorobenzene Detected by the Curiosity Rover in Yellowknife Bay: Evidence for Martian Organics in the Sheepbed Mudstone?",
+    "citation_url": "https://ntrs.nasa.gov/citations/20140017076",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20140017076/downloads/20140017076.pdf",
+    "local_path": "data/raw/20140017076.pdf"
+  },
+  {
+    "id": "20230016438",
+    "title": "In Situ Geologic Context Mapping Transect on the Floor of Jezero Crater From Mars 2020 Perseverance Rover Observations",
+    "citation_url": "https://ntrs.nasa.gov/citations/20230016438",
+    "pdf_url": "https://ntrs.nasa.gov/api/citations/20230016438/downloads/Crumpler%20et%20al%202023%20JGR%20Planets%20Mapping%20of%20Jezero.pdf",
+    "local_path": "data/raw/20230016438.pdf"
+  }
+]

@@ -187,12 +187,14 @@ export default function Papers(props: Props) {
   const [filters, showFilters] = useState(false);
   const [list, setList] = useState(discover);
   const [results, setResults] = useState<Paper[]>();
+  const [offline, setOffline] = useState(false);
   const [hits, setHits] = useState<Source[]>();
   const [error, fail] = useState("");
   const [busy, waiting] = useState(false);
   useEffect(() => {
     let active = true;
     if (!q.trim()) {
+      setOffline(false);
       setHits(undefined);
       setResults(undefined);
       waiting(false);
@@ -206,8 +208,20 @@ export default function Papers(props: Props) {
         try {
           const query = "?q=" + encodeURIComponent(q.trim());
           if (discover) {
-            const data = await api<Paper[]>("discover" + query);
-            if (active) setResults(data);
+            try {
+              const data = await api<Paper[]>("discover" + query);
+              if (active) {
+                setOffline(false);
+                setResults(data);
+              }
+            } catch {
+              const matches = await api<Source[]>("search" + query);
+              if (active) {
+                setOffline(true);
+                const keys = new Set(matches.filter(s => s.score >= 0.35).map(s => s.id));
+                setResults(papers.filter(p => keys.has(p.id) || p.title.toLowerCase().includes(q.trim().toLowerCase())));
+              }
+            }
           } else {
             const data = await api<Source[]>("search" + query);
             if (active) setHits(data.filter((s) => s.score >= 0.3));
@@ -224,7 +238,7 @@ export default function Papers(props: Props) {
       active = false;
       clearTimeout(timer);
     };
-  }, [q, discover]);
+  }, [q, discover, papers]);
   const indexed = (p: Paper) => papers.find((x) => x.id === p.id) || p;
   const rank = (p: Paper) =>
     p.title.toLowerCase().includes(q.trim().toLowerCase())
@@ -379,6 +393,9 @@ export default function Papers(props: Props) {
       {busy && (
         <p className="thinking">Searching {discover ? "NASA" : "passages"}…</p>
       )}
+      {offline && !busy && <p>Live catalog unavailable. Showing matches from the library.{" "}
+        <a href={"https://ntrs.nasa.gov/search?q=" + encodeURIComponent(q)} target="_blank" rel="noreferrer"><u>Search all NASA reports ↗</u></a>
+      </p>}
       {error && <p className="error">{error}</p>}
       {!busy && !error && !visible.length && (!discover || q) && (
         <div className="empty">
